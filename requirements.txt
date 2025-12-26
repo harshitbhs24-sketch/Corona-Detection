@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchvision>=0.15.0
+pandas
+scikit-learn
+matplotlib
+seaborn
+Pillow
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+huggingface_hub
