@@ -1,0 +1,200 @@
+device: cpu
+
+=== chest_covid_radiography ===
+  classes: ['COVID', 'Lung_Opacity', 'Normal', 'Viral Pneumonia'] | split: {'train': 4091, 'val': 877, 'test': 877}
+chest_covid_radiography / simple_cnn: started
+  [simple_cnn] epoch 1/10 loss 1.176 acc 0.509 | val acc 0.583
+chest_covid_radiography / simple_cnn: epoch 1/10  loss 1.176  train acc 0.509  val acc 0.583
+  [simple_cnn] epoch 2/10 loss 1.091 acc 0.574 | val acc 0.610
+chest_covid_radiography / simple_cnn: epoch 2/10  loss 1.091  train acc 0.574  val acc 0.610
+  [simple_cnn] epoch 3/10 loss 1.071 acc 0.597 | val acc 0.624
+chest_covid_radiography / simple_cnn: epoch 3/10  loss 1.071  train acc 0.597  val acc 0.624
+  [simple_cnn] epoch 4/10 loss 1.036 acc 0.628 | val acc 0.660
+chest_covid_radiography / simple_cnn: epoch 4/10  loss 1.036  train acc 0.628  val acc 0.660
+  [simple_cnn] epoch 5/10 loss 1.047 acc 0.631 | val acc 0.668
+chest_covid_radiography / simple_cnn: epoch 5/10  loss 1.047  train acc 0.631  val acc 0.668
+  [simple_cnn] epoch 6/10 loss 1.025 acc 0.648 | val acc 0.697
+chest_covid_radiography / simple_cnn: epoch 6/10  loss 1.025  train acc 0.648  val acc 0.697
+  [simple_cnn] epoch 7/10 loss 0.995 acc 0.659 | val acc 0.709
+chest_covid_radiography / simple_cnn: epoch 7/10  loss 0.995  train acc 0.659  val acc 0.709
+  [simple_cnn] epoch 8/10 loss 0.961 acc 0.679 | val acc 0.716
+chest_covid_radiography / simple_cnn: epoch 8/10  loss 0.961  train acc 0.679  val acc 0.716
+  [simple_cnn] epoch 9/10 loss 0.968 acc 0.684 | val acc 0.721
+chest_covid_radiography / simple_cnn: epoch 9/10  loss 0.968  train acc 0.684  val acc 0.721
+  [simple_cnn] epoch 10/10 loss 0.957 acc 0.684 | val acc 0.715
+chest_covid_radiography / simple_cnn: epoch 10/10  loss 0.957  train acc 0.684  val acc 0.715
+chest_covid_radiography / simple_cnn: DONE  acc 0.733  F1 0.731
+chest_covid_radiography / resnet18: started
+  [resnet18] epoch 1/10 loss 1.034 acc 0.665 | val acc 0.780
+chest_covid_radiography / resnet18: epoch 1/10  loss 1.034  train acc 0.665  val acc 0.780
+  [resnet18] epoch 2/10 loss 0.841 acc 0.779 | val acc 0.798
+chest_covid_radiography / resnet18: epoch 2/10  loss 0.841  train acc 0.779  val acc 0.798
+  [resnet18] epoch 3/10 loss 0.826 acc 0.794 | val acc 0.868
+chest_covid_radiography / resnet18: epoch 3/10  loss 0.826  train acc 0.794  val acc 0.868
+  [resnet18] epoch 4/10 loss 0.748 acc 0.836 | val acc 0.861
+chest_covid_radiography / resnet18: epoch 4/10  loss 0.748  train acc 0.836  val acc 0.861
+  [resnet18] epoch 5/10 loss 0.823 acc 0.823 | val acc 0.836
+chest_covid_radiography / resnet18: epoch 5/10  loss 0.823  train acc 0.823  val acc 0.836
+  [resnet18] epoch 6/10 loss 0.771 acc 0.848 | val acc 0.861
+chest_covid_radiography / resnet18: epoch 6/10  loss 0.771  train acc 0.848  val acc 0.861
+  [resnet18] epoch 7/10 loss 0.716 acc 0.871 | val acc 0.894
+chest_covid_radiography / resnet18: epoch 7/10  loss 0.716  train acc 0.871  val acc 0.894
+  [resnet18] epoch 8/10 loss 0.661 acc 0.883 | val acc 0.904
+chest_covid_radiography / resnet18: epoch 8/10  loss 0.661  train acc 0.883  val acc 0.904
+  [resnet18] epoch 9/10 loss 0.692 acc 0.884 | val acc 0.913
+chest_covid_radiography / resnet18: epoch 9/10  loss 0.692  train acc 0.884  val acc 0.913
+  [resnet18] epoch 10/10 loss 0.656 acc 0.898 | val acc 0.916
+chest_covid_radiography / resnet18: epoch 10/10  loss 0.656  train acc 0.898  val acc 0.916
+chest_covid_radiography / resnet18: DONE  acc 0.902  F1 0.904
+
+=== chest_tb ===
+  classes: ['Normal', 'Tuberculosis'] | split: {'train': 1540, 'val': 330, 'test': 330}
+chest_tb / simple_cnn: started
+  [simple_cnn] epoch 1/10 loss 0.614 acc 0.744 | val acc 0.897
+chest_tb / simple_cnn: epoch 1/10  loss 0.614  train acc 0.744  val acc 0.897
+  [simple_cnn] epoch 2/10 loss 0.468 acc 0.860 | val acc 0.945
+chest_tb / simple_cnn: epoch 2/10  loss 0.468  train acc 0.860  val acc 0.945
+  [simple_cnn] epoch 3/10 loss 0.490 acc 0.841 | val acc 0.939
+chest_tb / simple_cnn: epoch 3/10  loss 0.490  train acc 0.841  val acc 0.939
+  [simple_cnn] epoch 4/10 loss 0.448 acc 0.868 | val acc 0.952
+chest_tb / simple_cnn: epoch 4/10  loss 0.448  train acc 0.868  val acc 0.952
+  [simple_cnn] epoch 5/10 loss 0.457 acc 0.867 | val acc 0.961
+chest_tb / simple_cnn: epoch 5/10  loss 0.457  train acc 0.867  val acc 0.961
+  [simple_cnn] epoch 6/10 loss 0.430 acc 0.886 | val acc 0.945
+chest_tb / simple_cnn: epoch 6/10  loss 0.430  train acc 0.886  val acc 0.945
+  [simple_cnn] epoch 7/10 loss 0.463 acc 0.868 | val acc 0.958
+chest_tb / simple_cnn: epoch 7/10  loss 0.463  train acc 0.868  val acc 0.958
+  [simple_cnn] epoch 8/10 loss 0.447 acc 0.865 | val acc 0.961
+chest_tb / simple_cnn: epoch 8/10  loss 0.447  train acc 0.865  val acc 0.961
+  [simple_cnn] epoch 9/10 loss 0.428 acc 0.881 | val acc 0.961
+chest_tb / simple_cnn: epoch 9/10  loss 0.428  train acc 0.881  val acc 0.961
+  [simple_cnn] epoch 10/10 loss 0.448 acc 0.897 | val acc 0.961
+chest_tb / simple_cnn: epoch 10/10  loss 0.448  train acc 0.897  val acc 0.961
+chest_tb / simple_cnn: DONE  acc 0.930  F1 0.919
+chest_tb / resnet18: started
+  [resnet18] epoch 1/10 loss 0.664 acc 0.768 | val acc 0.867
+chest_tb / resnet18: epoch 1/10  loss 0.664  train acc 0.768  val acc 0.867
+  [resnet18] epoch 2/10 loss 0.405 acc 0.901 | val acc 0.964
+chest_tb / resnet18: epoch 2/10  loss 0.405  train acc 0.901  val acc 0.964
+  [resnet18] epoch 3/10 loss 0.426 acc 0.922 | val acc 0.991
+chest_tb / resnet18: epoch 3/10  loss 0.426  train acc 0.922  val acc 0.991
+  [resnet18] epoch 4/10 loss 0.390 acc 0.916 | val acc 0.997
+chest_tb / resnet18: epoch 4/10  loss 0.390  train acc 0.916  val acc 0.997
+  [resnet18] epoch 5/10 loss 0.368 acc 0.942 | val acc 0.973
+chest_tb / resnet18: epoch 5/10  loss 0.368  train acc 0.942  val acc 0.973
+  [resnet18] epoch 6/10 loss 0.323 acc 0.968 | val acc 0.997
+chest_tb / resnet18: epoch 6/10  loss 0.323  train acc 0.968  val acc 0.997
+  [resnet18] epoch 7/10 loss 0.369 acc 0.945 | val acc 0.994
+chest_tb / resnet18: epoch 7/10  loss 0.369  train acc 0.945  val acc 0.994
+  [resnet18] epoch 8/10 loss 0.366 acc 0.955 | val acc 0.997
+chest_tb / resnet18: epoch 8/10  loss 0.366  train acc 0.955  val acc 0.997
+  [resnet18] epoch 9/10 loss 0.331 acc 0.968 | val acc 0.994
+chest_tb / resnet18: epoch 9/10  loss 0.331  train acc 0.968  val acc 0.994
+  [resnet18] epoch 10/10 loss 0.357 acc 0.951 | val acc 0.994
+chest_tb / resnet18: epoch 10/10  loss 0.357  train acc 0.951  val acc 0.994
+chest_tb / resnet18: DONE  acc 0.982  F1 0.979
+
+=== brain_mri ===
+  classes: ['glioma', 'meningioma', 'notumor', 'pituitary'] | split: {'train': 4200, 'val': 900, 'test': 900}
+brain_mri / simple_cnn: started
+  [simple_cnn] epoch 1/10 loss 1.274 acc 0.436 | val acc 0.669
+brain_mri / simple_cnn: epoch 1/10  loss 1.274  train acc 0.436  val acc 0.669
+  [simple_cnn] epoch 2/10 loss 1.124 acc 0.582 | val acc 0.574
+brain_mri / simple_cnn: epoch 2/10  loss 1.124  train acc 0.582  val acc 0.574
+  [simple_cnn] epoch 3/10 loss 1.049 acc 0.631 | val acc 0.623
+brain_mri / simple_cnn: epoch 3/10  loss 1.049  train acc 0.631  val acc 0.623
+  [simple_cnn] epoch 4/10 loss 1.012 acc 0.657 | val acc 0.687
+brain_mri / simple_cnn: epoch 4/10  loss 1.012  train acc 0.657  val acc 0.687
+  [simple_cnn] epoch 5/10 loss 1.009 acc 0.661 | val acc 0.701
+brain_mri / simple_cnn: epoch 5/10  loss 1.009  train acc 0.661  val acc 0.701
+  [simple_cnn] epoch 6/10 loss 0.978 acc 0.684 | val acc 0.733
+brain_mri / simple_cnn: epoch 6/10  loss 0.978  train acc 0.684  val acc 0.733
+  [simple_cnn] epoch 7/10 loss 0.983 acc 0.687 | val acc 0.773
+brain_mri / simple_cnn: epoch 7/10  loss 0.983  train acc 0.687  val acc 0.773
+  [simple_cnn] epoch 8/10 loss 0.931 acc 0.704 | val acc 0.741
+brain_mri / simple_cnn: epoch 8/10  loss 0.931  train acc 0.704  val acc 0.741
+  [simple_cnn] epoch 9/10 loss 0.951 acc 0.702 | val acc 0.757
+brain_mri / simple_cnn: epoch 9/10  loss 0.951  train acc 0.702  val acc 0.757
+  [simple_cnn] epoch 10/10 loss 0.949 acc 0.698 | val acc 0.760
+brain_mri / simple_cnn: epoch 10/10  loss 0.949  train acc 0.698  val acc 0.760
+brain_mri / simple_cnn: DONE  acc 0.737  F1 0.741
+brain_mri / resnet18: started
+  [resnet18] epoch 1/10 loss 0.983 acc 0.724 | val acc 0.849
+brain_mri / resnet18: epoch 1/10  loss 0.983  train acc 0.724  val acc 0.849
+  [resnet18] epoch 2/10 loss 0.745 acc 0.849 | val acc 0.714
+brain_mri / resnet18: epoch 2/10  loss 0.745  train acc 0.849  val acc 0.714
+  [resnet18] epoch 3/10 loss 0.733 acc 0.860 | val acc 0.926
+brain_mri / resnet18: epoch 3/10  loss 0.733  train acc 0.860  val acc 0.926
+  [resnet18] epoch 4/10 loss 0.699 acc 0.882 | val acc 0.907
+brain_mri / resnet18: epoch 4/10  loss 0.699  train acc 0.882  val acc 0.907
+  [resnet18] epoch 5/10 loss 0.733 acc 0.877 | val acc 0.943
+brain_mri / resnet18: epoch 5/10  loss 0.733  train acc 0.877  val acc 0.943
+  [resnet18] epoch 6/10 loss 0.672 acc 0.901 | val acc 0.946
+brain_mri / resnet18: epoch 6/10  loss 0.672  train acc 0.901  val acc 0.946
+  [resnet18] epoch 7/10 loss 0.666 acc 0.907 | val acc 0.959
+brain_mri / resnet18: epoch 7/10  loss 0.666  train acc 0.907  val acc 0.959
+  [resnet18] epoch 8/10 loss 0.575 acc 0.938 | val acc 0.970
+brain_mri / resnet18: epoch 8/10  loss 0.575  train acc 0.938  val acc 0.970
+  [resnet18] epoch 9/10 loss 0.597 acc 0.946 | val acc 0.959
+brain_mri / resnet18: epoch 9/10  loss 0.597  train acc 0.946  val acc 0.959
+  [resnet18] epoch 10/10 loss 0.605 acc 0.935 | val acc 0.970
+brain_mri / resnet18: epoch 10/10  loss 0.605  train acc 0.935  val acc 0.970
+brain_mri / resnet18: DONE  acc 0.973  F1 0.973
+
+=== malaria_cells ===
+  classes: ['Parasitized', 'Uninfected'] | split: {'train': 2100, 'val': 450, 'test': 450}
+malaria_cells / simple_cnn: started
+  [simple_cnn] epoch 1/10 loss 0.675 acc 0.589 | val acc 0.669
+malaria_cells / simple_cnn: epoch 1/10  loss 0.675  train acc 0.589  val acc 0.669
+  [simple_cnn] epoch 2/10 loss 0.659 acc 0.631 | val acc 0.618
+malaria_cells / simple_cnn: epoch 2/10  loss 0.659  train acc 0.631  val acc 0.618
+  [simple_cnn] epoch 3/10 loss 0.639 acc 0.671 | val acc 0.769
+malaria_cells / simple_cnn: epoch 3/10  loss 0.639  train acc 0.671  val acc 0.769
+  [simple_cnn] epoch 4/10 loss 0.596 acc 0.736 | val acc 0.811
+malaria_cells / simple_cnn: epoch 4/10  loss 0.596  train acc 0.736  val acc 0.811
+  [simple_cnn] epoch 5/10 loss 0.519 acc 0.815 | val acc 0.902
+malaria_cells / simple_cnn: epoch 5/10  loss 0.519  train acc 0.815  val acc 0.902
+  [simple_cnn] epoch 6/10 loss 0.471 acc 0.869 | val acc 0.900
+malaria_cells / simple_cnn: epoch 6/10  loss 0.471  train acc 0.869  val acc 0.900
+  [simple_cnn] epoch 7/10 loss 0.456 acc 0.870 | val acc 0.916
+malaria_cells / simple_cnn: epoch 7/10  loss 0.456  train acc 0.870  val acc 0.916
+  [simple_cnn] epoch 8/10 loss 0.457 acc 0.871 | val acc 0.922
+malaria_cells / simple_cnn: epoch 8/10  loss 0.457  train acc 0.871  val acc 0.922
+  [simple_cnn] epoch 9/10 loss 0.443 acc 0.886 | val acc 0.922
+malaria_cells / simple_cnn: epoch 9/10  loss 0.443  train acc 0.886  val acc 0.922
+  [simple_cnn] epoch 10/10 loss 0.476 acc 0.867 | val acc 0.929
+malaria_cells / simple_cnn: epoch 10/10  loss 0.476  train acc 0.867  val acc 0.929
+malaria_cells / simple_cnn: DONE  acc 0.896  F1 0.895
+malaria_cells / resnet18: started
+  [resnet18] epoch 1/10 loss 0.607 acc 0.814 | val acc 0.931
+malaria_cells / resnet18: epoch 1/10  loss 0.607  train acc 0.814  val acc 0.931
+  [resnet18] epoch 2/10 loss 0.373 acc 0.929 | val acc 0.936
+malaria_cells / resnet18: epoch 2/10  loss 0.373  train acc 0.929  val acc 0.936
+  [resnet18] epoch 3/10 loss 0.370 acc 0.929 | val acc 0.944
+malaria_cells / resnet18: epoch 3/10  loss 0.370  train acc 0.929  val acc 0.944
+  [resnet18] epoch 4/10 loss 0.380 acc 0.922 | val acc 0.949
+malaria_cells / resnet18: epoch 4/10  loss 0.380  train acc 0.922  val acc 0.949
+  [resnet18] epoch 5/10 loss 0.359 acc 0.940 | val acc 0.951
+malaria_cells / resnet18: epoch 5/10  loss 0.359  train acc 0.940  val acc 0.951
+  [resnet18] epoch 6/10 loss 0.356 acc 0.944 | val acc 0.942
+malaria_cells / resnet18: epoch 6/10  loss 0.356  train acc 0.944  val acc 0.942
+  [resnet18] epoch 7/10 loss 0.339 acc 0.955 | val acc 0.951
+malaria_cells / resnet18: epoch 7/10  loss 0.339  train acc 0.955  val acc 0.951
+  [resnet18] epoch 8/10 loss 0.358 acc 0.941 | val acc 0.947
+malaria_cells / resnet18: epoch 8/10  loss 0.358  train acc 0.941  val acc 0.947
+  [resnet18] epoch 9/10 loss 0.353 acc 0.946 | val acc 0.951
+malaria_cells / resnet18: epoch 9/10  loss 0.353  train acc 0.946  val acc 0.951
+  [resnet18] epoch 10/10 loss 0.382 acc 0.928 | val acc 0.951
+malaria_cells / resnet18: epoch 10/10  loss 0.382  train acc 0.928  val acc 0.951
+malaria_cells / resnet18: DONE  acc 0.944  F1 0.944
+
+                 dataset      model  accuracy  balanced_accuracy  precision_macro  recall_macro  f1_macro  roc_auc_ovr
+chest_covid_radiography simple_cnn     0.733              0.738            0.747         0.738     0.731        0.925
+chest_covid_radiography   resnet18     0.902              0.903            0.908         0.903     0.904        0.985
+               chest_tb simple_cnn     0.930              0.916            0.922         0.916     0.919        0.977
+               chest_tb   resnet18     0.982              0.971            0.987         0.971     0.979        0.999
+              brain_mri simple_cnn     0.737              0.737            0.771         0.737     0.741        0.935
+              brain_mri   resnet18     0.973              0.973            0.974         0.973     0.973        0.999
+          malaria_cells simple_cnn     0.896              0.896            0.898         0.896     0.895        0.964
+          malaria_cells   resnet18     0.944              0.944            0.946         0.944     0.944        0.988
+ALL DONE

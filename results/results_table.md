@@ -1,0 +1,22 @@
+| dataset                 | model       |   accuracy |   balanced_accuracy |   precision_macro |   recall_macro |   f1_macro |   roc_auc_ovr |
+|:------------------------|:------------|-----------:|--------------------:|------------------:|---------------:|-----------:|--------------:|
+| chest_covid_radiography | pca_svm_rbf |      0.849 |               0.852 |             0.854 |          0.852 |      0.853 |         0.967 |
+| chest_covid_radiography | pca_logreg  |      0.702 |               0.708 |             0.703 |          0.708 |      0.705 |         0.891 |
+| chest_covid_radiography | mlp         |      0.718 |               0.724 |             0.719 |          0.724 |      0.719 |         0.911 |
+| chest_covid_radiography | simple_cnn  |      0.751 |               0.755 |             0.76  |          0.755 |      0.756 |         0.929 |
+| chest_covid_radiography | resnet18    |      0.909 |               0.91  |             0.912 |          0.91  |      0.91  |         0.988 |
+| chest_tb                | pca_svm_rbf |      0.973 |               0.965 |             0.972 |          0.965 |      0.968 |         0.996 |
+| chest_tb                | pca_logreg  |      0.942 |               0.943 |             0.928 |          0.943 |      0.935 |         0.985 |
+| chest_tb                | mlp         |      0.942 |               0.93  |             0.937 |          0.93  |      0.933 |         0.982 |
+| chest_tb                | simple_cnn  |      0.952 |               0.942 |             0.946 |          0.942 |      0.944 |         0.989 |
+| chest_tb                | resnet18    |      0.994 |               0.996 |             0.991 |          0.996 |      0.993 |         1     |
+| brain_mri               | pca_svm_rbf |      0.891 |               0.891 |             0.889 |          0.891 |      0.89  |         0.976 |
+| brain_mri               | pca_logreg  |      0.753 |               0.753 |             0.752 |          0.753 |      0.752 |         0.913 |
+| brain_mri               | mlp         |      0.701 |               0.701 |             0.704 |          0.701 |      0.694 |         0.895 |
+| brain_mri               | simple_cnn  |      0.797 |               0.797 |             0.792 |          0.797 |      0.793 |         0.944 |
+| brain_mri               | resnet18    |      0.982 |               0.982 |             0.982 |          0.982 |      0.982 |         0.999 |
+| malaria_cells           | pca_svm_rbf |      0.718 |               0.718 |             0.718 |          0.718 |      0.718 |         0.779 |
+| malaria_cells           | pca_logreg  |      0.678 |               0.678 |             0.678 |          0.678 |      0.678 |         0.723 |
+| malaria_cells           | mlp         |      0.658 |               0.658 |             0.659 |          0.658 |      0.657 |         0.694 |
+| malaria_cells           | simple_cnn  |      0.853 |               0.853 |             0.853 |          0.853 |      0.853 |         0.94  |
+| malaria_cells           | resnet18    |      0.958 |               0.958 |             0.958 |          0.958 |      0.958 |         0.988 |

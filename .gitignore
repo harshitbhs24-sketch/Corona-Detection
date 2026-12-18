@@ -1,70 +1,31 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-
-# Virtual Environment
+﻿# environments / caches
 .venv/
-env/
 venv/
-ENV/
-
-# Distribution / Packaging
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Jupyter Notebooks
-.ipynb_checkpoints
-
-# React / Node.js
-frontend/node_modules/
-frontend/dist/
-frontend/build/
-frontend/.env
-frontend/.env.local
-frontend/.env.development.local
-frontend/.env.test.local
-frontend/.env.production.local
-frontend/npm-debug.log*
-frontend/yarn-debug.log*
-frontend/yarn-error.log*
-
-# Models
-# Models are hosted on Hugging Face to avoid large file issues.
-models/*.pth
-
-# IDEs & OS
-.idea/
-.vscode/
-*.swp
-.DS_Store
-Thumbs.db
-
-# Logs and databases
-*.log
-*.sqlite
-
-# Archives and Temp
-legacy_archive/
-tmp/
-
-# Secrets
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+# data & large artifacts
+datasets/
+results/_cache/
+hf_space/torch_hub/
+hf_space/models/
+*.pth
+*.pt
+*.joblib
+*.npz
+*.npy
+*.zip
+*.7z
+*.tar
+*.tar.gz
+# secrets
 .env
-
-# Data (Large Datasets)
-data/Coronahack-Chest-XRay-Dataset/
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+# local logs
+hf_*_log.txt
+hf_*_err.txt

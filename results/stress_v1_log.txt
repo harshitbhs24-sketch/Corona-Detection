@@ -1,0 +1,13 @@
+chest_covid_radiography  simple_cnn clean 0.751  mean corrupted 0.595  worst noise (s=40) 0.260
+chest_covid_radiography  resnet18   clean 0.909  mean corrupted 0.570  worst noise (s=40) 0.257
+chest_tb                 simple_cnn clean 0.952  mean corrupted 0.858  worst noise (s=40) 0.376
+chest_tb                 resnet18   clean 0.994  mean corrupted 0.770  worst annotations (8 marks) 0.324
+brain_mri                simple_cnn clean 0.797  mean corrupted 0.566  worst noise (s=40) 0.250
+brain_mri                resnet18   clean 0.982  mean corrupted 0.778  worst annotations (8 marks) 0.371
+malaria_cells            simple_cnn clean 0.853  mean corrupted 0.745  worst brightness/contrast strong 0.500
+malaria_cells            resnet18   clean 0.958  mean corrupted 0.837  worst noise (s=40) 0.524
+cross-source: chest_covid_radiography Normal (225) -> chest_tb simple_cnn: predicted Normal 88.9%
+cross-source: chest_covid_radiography Normal (225) -> chest_tb resnet18: predicted Normal 100.0%
+cross-source: chest_tb Normal (225) -> chest_covid_radiography simple_cnn: predicted Normal 76.9%
+cross-source: chest_tb Normal (225) -> chest_covid_radiography resnet18: predicted Normal 80.0%
+wrote ..\results\stress_v1.json

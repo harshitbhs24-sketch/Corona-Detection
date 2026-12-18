@@ -1,0 +1,89 @@
+{
+ "dataset": "malaria_cells",
+ "task": "Malaria blood cells",
+ "classes": [
+  "Parasitized",
+  "Uninfected"
+ ],
+ "split": {
+  "train": 2100,
+  "val": 450,
+  "test": 450
+ },
+ "size": 96,
+ "epochs": 6,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "pca_svm_rbf": {
+   "accuracy": 0.7177777777777777,
+   "balanced_accuracy": 0.7177777777777777,
+   "precision_macro": 0.7179887693767795,
+   "recall_macro": 0.7177777777777777,
+   "f1_macro": 0.7177094704397607,
+   "roc_auc_ovr": 0.7787061728395062,
+   "val_accuracy": 0.6711111111111111
+  },
+  "pca_logreg": {
+   "accuracy": 0.6777777777777778,
+   "balanced_accuracy": 0.6777777777777778,
+   "precision_macro": 0.6777812895069533,
+   "recall_macro": 0.6777777777777778,
+   "f1_macro": 0.6777761865490693,
+   "roc_auc_ovr": 0.7232,
+   "val_accuracy": 0.6555555555555556
+  },
+  "mlp": {
+   "accuracy": 0.6577777777777778,
+   "balanced_accuracy": 0.6577777777777778,
+   "precision_macro": 0.6585796819472295,
+   "recall_macro": 0.6577777777777778,
+   "f1_macro": 0.6573445936591444,
+   "roc_auc_ovr": 0.6944592592592593,
+   "best_val_accuracy": 0.62,
+   "train_seconds": 25.1,
+   "params": 7094722,
+   "pretrained_weights": false
+  },
+  "simple_cnn": {
+   "accuracy": 0.8533333333333334,
+   "balanced_accuracy": 0.8533333333333333,
+   "precision_macro": 0.853445039419866,
+   "recall_macro": 0.8533333333333333,
+   "f1_macro": 0.853321743940262,
+   "roc_auc_ovr": 0.9398518518518518,
+   "best_val_accuracy": 0.8733333333333333,
+   "train_seconds": 168.5,
+   "params": 355778,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9577777777777777,
+   "balanced_accuracy": 0.9577777777777778,
+   "precision_macro": 0.9578591749644381,
+   "recall_macro": 0.9577777777777778,
+   "f1_macro": 0.9577759011511623,
+   "roc_auc_ovr": 0.9877728395061728,
+   "best_val_accuracy": 0.9533333333333334,
+   "train_seconds": 463.1,
+   "params": 11177538,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {
+  "kmeans": {
+   "ARI": 0.03632162442960382,
+   "NMI": 0.03241783102262831,
+   "homogeneity": 0.031164497698938882
+  },
+  "gmm_em": {
+   "ARI": 0.015768667432984818,
+   "NMI": 0.014496801316153727,
+   "homogeneity": 0.014054156061460132
+  }
+ },
+ "pca": {
+  "pca_components": 50,
+  "variance_kept": 0.8169277310371399
+ }
+}

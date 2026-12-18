@@ -1,0 +1,5 @@
+verdict distribution on each dataset TEST split (cached 96px; file-level checks not applicable)
+chest_covid_radiography  n=877 overall acc=91.0% | Confident: 46.2% of images, acc 99.0% | Uncertain: 52.7% of images, acc 84.4% | Not reliable: 1.1% of images, acc 70.0% |
+chest_tb                 n=330 overall acc=99.7% | Confident: 87.9% of images, acc 100.0% | Uncertain: 11.8% of images, acc 97.4% | Not reliable: 0.3% of images, acc 100.0% |
+brain_mri                n=900 overall acc=98.3% | Confident: 60.6% of images, acc 99.6% | Uncertain: 38.9% of images, acc 96.3% | Not reliable: 0.6% of images, acc 100.0% |
+malaria_cells            n=450 overall acc=95.8% | Confident: 77.8% of images, acc 98.0% | Uncertain: 20.9% of images, acc 87.2% | Not reliable: 1.3% of images, acc 100.0% |

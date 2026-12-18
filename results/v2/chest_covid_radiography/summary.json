@@ -1,0 +1,47 @@
+{
+ "dataset": "chest_covid_radiography",
+ "task": "Chest X-ray: COVID-19 / Pneumonia / Opacity",
+ "classes": [
+  "COVID",
+  "Lung_Opacity",
+  "Normal",
+  "Viral Pneumonia"
+ ],
+ "split": {
+  "train": 4091,
+  "val": 877,
+  "test": 877
+ },
+ "size": 96,
+ "epochs": 10,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "simple_cnn": {
+   "accuracy": 0.7331812998859749,
+   "balanced_accuracy": 0.7375962596259625,
+   "precision_macro": 0.7469477375562308,
+   "recall_macro": 0.7375962596259625,
+   "f1_macro": 0.7308447353339163,
+   "roc_auc_ovr": 0.9249581159547446,
+   "best_val_accuracy": 0.7206385404789054,
+   "train_seconds": 837.0,
+   "params": 356036,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9019384264538198,
+   "balanced_accuracy": 0.9030528052805281,
+   "precision_macro": 0.9077017875715336,
+   "recall_macro": 0.9030528052805281,
+   "f1_macro": 0.9043891939956852,
+   "roc_auc_ovr": 0.9846828916020437,
+   "best_val_accuracy": 0.9156214367160775,
+   "train_seconds": 1470.3,
+   "params": 11178564,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {},
+ "pca": {}
+}

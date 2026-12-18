@@ -1,0 +1,91 @@
+{
+ "dataset": "brain_mri",
+ "task": "Brain MRI: Tumor type",
+ "classes": [
+  "glioma",
+  "meningioma",
+  "notumor",
+  "pituitary"
+ ],
+ "split": {
+  "train": 4200,
+  "val": 900,
+  "test": 900
+ },
+ "size": 96,
+ "epochs": 6,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "pca_svm_rbf": {
+   "accuracy": 0.8911111111111111,
+   "balanced_accuracy": 0.8911111111111112,
+   "precision_macro": 0.8893097762708547,
+   "recall_macro": 0.8911111111111112,
+   "f1_macro": 0.8895180738838347,
+   "roc_auc_ovr": 0.9761481481481482,
+   "val_accuracy": 0.8855555555555555
+  },
+  "pca_logreg": {
+   "accuracy": 0.7533333333333333,
+   "balanced_accuracy": 0.7533333333333333,
+   "precision_macro": 0.752193844183077,
+   "recall_macro": 0.7533333333333333,
+   "f1_macro": 0.7515477950807765,
+   "roc_auc_ovr": 0.9132526748971194,
+   "val_accuracy": 0.7611111111111111
+  },
+  "mlp": {
+   "accuracy": 0.7011111111111111,
+   "balanced_accuracy": 0.701111111111111,
+   "precision_macro": 0.7044259104468844,
+   "recall_macro": 0.701111111111111,
+   "f1_macro": 0.6937394310693127,
+   "roc_auc_ovr": 0.8947901234567901,
+   "best_val_accuracy": 0.7177777777777777,
+   "train_seconds": 42.3,
+   "params": 7094852,
+   "pretrained_weights": false
+  },
+  "simple_cnn": {
+   "accuracy": 0.7966666666666666,
+   "balanced_accuracy": 0.7966666666666666,
+   "precision_macro": 0.7917651144651366,
+   "recall_macro": 0.7966666666666666,
+   "f1_macro": 0.7934886295506649,
+   "roc_auc_ovr": 0.944401646090535,
+   "best_val_accuracy": 0.8155555555555556,
+   "train_seconds": 417.5,
+   "params": 356036,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9822222222222222,
+   "balanced_accuracy": 0.9822222222222222,
+   "precision_macro": 0.9822863093976438,
+   "recall_macro": 0.9822222222222222,
+   "f1_macro": 0.9822035063006761,
+   "roc_auc_ovr": 0.9987539094650205,
+   "best_val_accuracy": 0.9688888888888889,
+   "train_seconds": 1179.1,
+   "params": 11178564,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {
+  "kmeans": {
+   "ARI": 0.16521255363695939,
+   "NMI": 0.20822793353287267,
+   "homogeneity": 0.18672937953586569
+  },
+  "gmm_em": {
+   "ARI": 0.14426173888349456,
+   "NMI": 0.21407588097676522,
+   "homogeneity": 0.20576314490802428
+  }
+ },
+ "pca": {
+  "pca_components": 50,
+  "variance_kept": 0.7798339128494263
+ }
+}

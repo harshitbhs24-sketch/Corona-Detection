@@ -1,0 +1,10 @@
+{
+ "chest_covid_radiography__simple_cnn": 0.654582142829895,
+ "chest_covid_radiography__resnet18": 0.6159912347793579,
+ "chest_tb__simple_cnn": 0.36243492364883423,
+ "chest_tb__resnet18": 0.2943050265312195,
+ "brain_mri__simple_cnn": 0.4997210204601288,
+ "brain_mri__resnet18": 0.5197432041168213,
+ "malaria_cells__simple_cnn": 0.5386620759963989,
+ "malaria_cells__resnet18": 0.5453209280967712
+}

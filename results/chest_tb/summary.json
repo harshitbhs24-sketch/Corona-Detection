@@ -1,0 +1,89 @@
+{
+ "dataset": "chest_tb",
+ "task": "Chest X-ray: Tuberculosis",
+ "classes": [
+  "Normal",
+  "Tuberculosis"
+ ],
+ "split": {
+  "train": 1540,
+  "val": 330,
+  "test": 330
+ },
+ "size": 96,
+ "epochs": 6,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "pca_svm_rbf": {
+   "accuracy": 0.9727272727272728,
+   "balanced_accuracy": 0.9647619047619047,
+   "precision_macro": 0.9721362229102167,
+   "recall_macro": 0.9647619047619047,
+   "f1_macro": 0.9683270947307803,
+   "roc_auc_ovr": 0.9963597883597883,
+   "val_accuracy": 0.9878787878787879
+  },
+  "pca_logreg": {
+   "accuracy": 0.9424242424242424,
+   "balanced_accuracy": 0.9425396825396826,
+   "precision_macro": 0.9282028178243775,
+   "recall_macro": 0.9425396825396826,
+   "f1_macro": 0.9347765028970884,
+   "roc_auc_ovr": 0.9850158730158731,
+   "val_accuracy": 0.9606060606060606
+  },
+  "mlp": {
+   "accuracy": 0.9424242424242424,
+   "balanced_accuracy": 0.9298412698412699,
+   "precision_macro": 0.9366615067079462,
+   "recall_macro": 0.9298412698412699,
+   "f1_macro": 0.9331349777649807,
+   "roc_auc_ovr": 0.9821375661375662,
+   "best_val_accuracy": 0.9636363636363636,
+   "train_seconds": 27.5,
+   "params": 7094722,
+   "pretrained_weights": false
+  },
+  "simple_cnn": {
+   "accuracy": 0.9515151515151515,
+   "balanced_accuracy": 0.9415873015873015,
+   "precision_macro": 0.9461956289294726,
+   "recall_macro": 0.9415873015873015,
+   "f1_macro": 0.9438393464942137,
+   "roc_auc_ovr": 0.9892910052910053,
+   "best_val_accuracy": 0.9727272727272728,
+   "train_seconds": 213.4,
+   "params": 355778,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9939393939393939,
+   "balanced_accuracy": 0.9955555555555555,
+   "precision_macro": 0.9906542056074766,
+   "recall_macro": 0.9955555555555555,
+   "f1_macro": 0.9930508760107817,
+   "roc_auc_ovr": 0.9999576719576719,
+   "best_val_accuracy": 0.996969696969697,
+   "train_seconds": 773.9,
+   "params": 11177538,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {
+  "kmeans": {
+   "ARI": 0.01755889275772573,
+   "NMI": 0.005354140322888387,
+   "homogeneity": 0.005496674754922448
+  },
+  "gmm_em": {
+   "ARI": 0.2999258996091966,
+   "NMI": 0.20515553664799457,
+   "homogeneity": 0.18033448206898745
+  }
+ },
+ "pca": {
+  "pca_components": 50,
+  "variance_kept": 0.9256558418273926
+ }
+}

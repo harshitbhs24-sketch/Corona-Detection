@@ -1,0 +1,45 @@
+{
+ "dataset": "malaria_cells",
+ "task": "Malaria blood cells",
+ "classes": [
+  "Parasitized",
+  "Uninfected"
+ ],
+ "split": {
+  "train": 2100,
+  "val": 450,
+  "test": 450
+ },
+ "size": 96,
+ "epochs": 10,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "simple_cnn": {
+   "accuracy": 0.8955555555555555,
+   "balanced_accuracy": 0.8955555555555555,
+   "precision_macro": 0.8978266052129689,
+   "recall_macro": 0.8955555555555555,
+   "f1_macro": 0.8954062835355149,
+   "roc_auc_ovr": 0.9639506172839507,
+   "best_val_accuracy": 0.9288888888888889,
+   "train_seconds": 290.0,
+   "params": 355778,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9444444444444444,
+   "balanced_accuracy": 0.9444444444444444,
+   "precision_macro": 0.9459330902172189,
+   "recall_macro": 0.9444444444444444,
+   "f1_macro": 0.9443980408340789,
+   "roc_auc_ovr": 0.9878123456790124,
+   "best_val_accuracy": 0.9511111111111111,
+   "train_seconds": 732.0,
+   "params": 11177538,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {},
+ "pca": {}
+}

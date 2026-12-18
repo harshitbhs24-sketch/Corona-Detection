@@ -1,0 +1,14 @@
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+scikit-learn>=1.5
+joblib
+scipy
+pillow
+numpy
+pandas
+matplotlib
+seaborn
+gradio==6.32.0

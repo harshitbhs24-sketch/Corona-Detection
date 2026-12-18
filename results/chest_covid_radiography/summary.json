@@ -1,0 +1,91 @@
+{
+ "dataset": "chest_covid_radiography",
+ "task": "Chest X-ray: COVID-19 / Pneumonia / Opacity",
+ "classes": [
+  "COVID",
+  "Lung_Opacity",
+  "Normal",
+  "Viral Pneumonia"
+ ],
+ "split": {
+  "train": 4091,
+  "val": 877,
+  "test": 877
+ },
+ "size": 96,
+ "epochs": 6,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "pca_svm_rbf": {
+   "accuracy": 0.8494868871151653,
+   "balanced_accuracy": 0.851941694169417,
+   "precision_macro": 0.8540598465226612,
+   "recall_macro": 0.851941694169417,
+   "f1_macro": 0.8528910103081653,
+   "roc_auc_ovr": 0.9672577845719132,
+   "val_accuracy": 0.8209806157354618
+  },
+  "pca_logreg": {
+   "accuracy": 0.7023945267958951,
+   "balanced_accuracy": 0.7083553355335533,
+   "precision_macro": 0.7030099438975642,
+   "recall_macro": 0.7083553355335533,
+   "f1_macro": 0.7052583094726016,
+   "roc_auc_ovr": 0.8911794292926225,
+   "val_accuracy": 0.701254275940707
+  },
+  "mlp": {
+   "accuracy": 0.7183580387685291,
+   "balanced_accuracy": 0.7242904290429043,
+   "precision_macro": 0.7190250400776717,
+   "recall_macro": 0.7242904290429043,
+   "f1_macro": 0.7185730121173836,
+   "roc_auc_ovr": 0.9114966445519808,
+   "best_val_accuracy": 0.7194982896237172,
+   "train_seconds": 46.0,
+   "params": 7094852,
+   "pretrained_weights": false
+  },
+  "simple_cnn": {
+   "accuracy": 0.7514253135689852,
+   "balanced_accuracy": 0.754994499449945,
+   "precision_macro": 0.759770110328142,
+   "recall_macro": 0.754994499449945,
+   "f1_macro": 0.7559072223591337,
+   "roc_auc_ovr": 0.9286877476091167,
+   "best_val_accuracy": 0.7639680729760547,
+   "train_seconds": 12358.4,
+   "params": 356036,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9087799315849487,
+   "balanced_accuracy": 0.9098459845984599,
+   "precision_macro": 0.9116998116295587,
+   "recall_macro": 0.9098459845984599,
+   "f1_macro": 0.9102918628846786,
+   "roc_auc_ovr": 0.9879001847014968,
+   "best_val_accuracy": 0.9224629418472063,
+   "train_seconds": 1139.1,
+   "params": 11178564,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {
+  "kmeans": {
+   "ARI": 0.18370264649654847,
+   "NMI": 0.2032319152985066,
+   "homogeneity": 0.20273680105595576
+  },
+  "gmm_em": {
+   "ARI": 0.1643707918434649,
+   "NMI": 0.22458856368111169,
+   "homogeneity": 0.20889945247247532
+  }
+ },
+ "pca": {
+  "pca_components": 50,
+  "variance_kept": 0.9317736029624939
+ }
+}

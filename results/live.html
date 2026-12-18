@@ -1,0 +1,67 @@
+<!doctype html><meta charset=utf-8><title>MLEE live training</title>
+<style>body{font:14px system-ui;margin:20px;background:#0f1419;color:#e6e6e6}table{border-collapse:collapse;width:100%}
+td,th{padding:5px 9px;border-bottom:1px solid #2a3340;text-align:left}.bar{background:#2a3340;width:120px;height:8px;display:inline-block;margin-right:8px;border-radius:4px}
+.bar div{background:#4ade80;height:8px;border-radius:4px}pre{background:#0b0f14;padding:10px;max-height:300px;overflow:auto}</style>
+<h2>MLEE live training (finished)</h2>
+<p>Elapsed 290 min 23 s</p>
+<table><tr><th>Dataset</th><th>Method</th><th>Progress</th><th>Train loss</th><th>Val acc</th><th>Test acc</th><th>Test recall</th><th>Test F1</th><th></th></tr><tr><td>chest_covid_radiography</td><td>classical (PCA / SVM / LogReg / k-means / GMM)</td><td><div class=bar><div style='width:100%'></div></div>1/1</td><td></td><td></td><td></td><td></td><td></td><td>✔</td></tr><tr><td>chest_covid_radiography</td><td>pca_svm_rbf</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.8495</td><td>0.8519</td><td>0.8529</td><td>✔</td></tr><tr><td>chest_covid_radiography</td><td>pca_logreg</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.7024</td><td>0.7084</td><td>0.7053</td><td>✔</td></tr><tr><td>chest_covid_radiography</td><td>mlp</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.7784</td><td>0.7195</td><td>0.7184</td><td>0.7243</td><td>0.7186</td><td>✔</td></tr><tr><td>chest_covid_radiography</td><td>simple_cnn</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.6527</td><td>0.764</td><td>0.7514</td><td>0.755</td><td>0.7559</td><td>✔</td></tr><tr><td>chest_covid_radiography</td><td>resnet18</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.116</td><td>0.9168</td><td>0.9088</td><td>0.9098</td><td>0.9103</td><td>✔</td></tr><tr><td>chest_tb</td><td>classical (PCA / SVM / LogReg / k-means / GMM)</td><td><div class=bar><div style='width:100%'></div></div>1/1</td><td></td><td></td><td></td><td></td><td></td><td>✔</td></tr><tr><td>chest_tb</td><td>pca_svm_rbf</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.9727</td><td>0.9648</td><td>0.9683</td><td>✔</td></tr><tr><td>chest_tb</td><td>pca_logreg</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.9424</td><td>0.9425</td><td>0.9348</td><td>✔</td></tr><tr><td>chest_tb</td><td>mlp</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.2129</td><td>0.9545</td><td>0.9424</td><td>0.9298</td><td>0.9331</td><td>✔</td></tr><tr><td>chest_tb</td><td>simple_cnn</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.1756</td><td>0.9727</td><td>0.9515</td><td>0.9416</td><td>0.9438</td><td>✔</td></tr><tr><td>chest_tb</td><td>resnet18</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.021</td><td>0.997</td><td>0.9939</td><td>0.9956</td><td>0.9931</td><td>✔</td></tr><tr><td>brain_mri</td><td>classical (PCA / SVM / LogReg / k-means / GMM)</td><td><div class=bar><div style='width:100%'></div></div>1/1</td><td></td><td></td><td></td><td></td><td></td><td>✔</td></tr><tr><td>brain_mri</td><td>pca_svm_rbf</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.8911</td><td>0.8911</td><td>0.8895</td><td>✔</td></tr><tr><td>brain_mri</td><td>pca_logreg</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.7533</td><td>0.7533</td><td>0.7515</td><td>✔</td></tr><tr><td>brain_mri</td><td>mlp</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.8908</td><td>0.7178</td><td>0.7011</td><td>0.7011</td><td>0.6937</td><td>✔</td></tr><tr><td>brain_mri</td><td>simple_cnn</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.5408</td><td>0.8156</td><td>0.7967</td><td>0.7967</td><td>0.7935</td><td>✔</td></tr><tr><td>brain_mri</td><td>resnet18</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.0409</td><td>0.9689</td><td>0.9822</td><td>0.9822</td><td>0.9822</td><td>✔</td></tr><tr><td>malaria_cells</td><td>classical (PCA / SVM / LogReg / k-means / GMM)</td><td><div class=bar><div style='width:100%'></div></div>1/1</td><td></td><td></td><td></td><td></td><td></td><td>✔</td></tr><tr><td>malaria_cells</td><td>pca_svm_rbf</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.7178</td><td>0.7178</td><td>0.7177</td><td>✔</td></tr><tr><td>malaria_cells</td><td>pca_logreg</td><td><div class=bar><div style='width:100%'></div></div>0/-</td><td></td><td></td><td>0.6778</td><td>0.6778</td><td>0.6778</td><td>✔</td></tr><tr><td>malaria_cells</td><td>mlp</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.6614</td><td>0.62</td><td>0.6578</td><td>0.6578</td><td>0.6573</td><td>✔</td></tr><tr><td>malaria_cells</td><td>simple_cnn</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.2992</td><td>0.8733</td><td>0.8533</td><td>0.8533</td><td>0.8533</td><td>✔</td></tr><tr><td>malaria_cells</td><td>resnet18</td><td><div class=bar><div style='width:100%'></div></div>6/6</td><td>0.0571</td><td>0.9533</td><td>0.9578</td><td>0.9578</td><td>0.9578</td><td>✔</td></tr></table>
+<h3>Log</h3><pre>22:55:06  ALL DONE
+22:55:04  malaria_cells / resnet18: DONE  acc 0.958  F1 0.958
+22:55:00  malaria_cells / resnet18: epoch 6/6  loss 0.057  train acc 0.977  val acc 0.953
+22:53:34  malaria_cells / resnet18: epoch 5/6  loss 0.074  train acc 0.973  val acc 0.953
+22:52:14  malaria_cells / resnet18: epoch 4/6  loss 0.092  train acc 0.968  val acc 0.951
+22:50:58  malaria_cells / resnet18: epoch 3/6  loss 0.108  train acc 0.961  val acc 0.949
+22:49:47  malaria_cells / resnet18: epoch 2/6  loss 0.130  train acc 0.950  val acc 0.951
+22:48:32  malaria_cells / resnet18: epoch 1/6  loss 0.285  train acc 0.894  val acc 0.873
+22:47:19  malaria_cells / resnet18: started
+22:47:19  malaria_cells / simple_cnn: DONE  acc 0.853  F1 0.853
+22:47:17  malaria_cells / simple_cnn: epoch 6/6  loss 0.299  train acc 0.888  val acc 0.873
+22:46:53  malaria_cells / simple_cnn: epoch 5/6  loss 0.355  train acc 0.870  val acc 0.873
+22:46:28  malaria_cells / simple_cnn: epoch 4/6  loss 0.488  train acc 0.797  val acc 0.813
+22:45:59  malaria_cells / simple_cnn: epoch 3/6  loss 0.568  train acc 0.721  val acc 0.764
+22:45:35  malaria_cells / simple_cnn: epoch 2/6  loss 0.617  train acc 0.682  val acc 0.707
+22:45:03  malaria_cells / simple_cnn: epoch 1/6  loss 0.647  train acc 0.623  val acc 0.676
+22:44:29  malaria_cells / simple_cnn: started
+22:44:28  malaria_cells / mlp: DONE  acc 0.658  F1 0.657
+22:44:27  malaria_cells / mlp: epoch 6/6  loss 0.661  train acc 0.609  val acc 0.620
+22:44:24  malaria_cells / mlp: epoch 5/6  loss 0.661  train acc 0.604  val acc 0.613
+22:44:20  malaria_cells / mlp: epoch 4/6  loss 0.670  train acc 0.585  val acc 0.611
+22:44:17  malaria_cells / mlp: epoch 3/6  loss 0.685  train acc 0.553  val acc 0.618
+22:44:12  malaria_cells / mlp: epoch 2/6  loss 0.699  train acc 0.552  val acc 0.611
+22:44:07  malaria_cells / mlp: epoch 1/6  loss 1.555  train acc 0.522  val acc 0.573
+22:44:01  malaria_cells / mlp: started
+22:44:01  malaria_cells / pca_logreg: DONE  acc 0.678  F1 0.678
+22:44:01  malaria_cells / pca_svm_rbf: DONE  acc 0.718  F1 0.718
+22:43:55  malaria_cells / classical (PCA / SVM / LogReg / k-means / GMM): started
+22:43:13  brain_mri / resnet18: DONE  acc 0.982  F1 0.982
+22:43:03  brain_mri / resnet18: epoch 6/6  loss 0.041  train acc 0.986  val acc 0.969
+22:40:20  brain_mri / resnet18: epoch 5/6  loss 0.058  train acc 0.979  val acc 0.968
+22:36:44  brain_mri / resnet18: epoch 4/6  loss 0.116  train acc 0.959  val acc 0.958
+22:33:26  brain_mri / resnet18: epoch 3/6  loss 0.187  train acc 0.933  val acc 0.948
+22:29:55  brain_mri / resnet18: epoch 2/6  loss 0.236  train acc 0.920  val acc 0.892
+22:26:52  brain_mri / resnet18: epoch 1/6  loss 0.517  train acc 0.822  val acc 0.849
+22:23:28  brain_mri / resnet18: started
+22:23:27  brain_mri / simple_cnn: DONE  acc 0.797  F1 0.793
+22:23:23  brain_mri / simple_cnn: epoch 6/6  loss 0.541  train acc 0.793  val acc 0.816
+22:22:16  brain_mri / simple_cnn: epoch 5/6  loss 0.560  train acc 0.781  val acc 0.807
+22:21:09  brain_mri / simple_cnn: epoch 4/6  loss 0.603  train acc 0.766  val acc 0.794
+22:20:05  brain_mri / simple_cnn: epoch 3/6  loss 0.686  train acc 0.728  val acc 0.769
+22:18:57  brain_mri / simple_cnn: epoch 2/6  loss 0.833  train acc 0.668  val acc 0.713
+22:17:51  brain_mri / simple_cnn: epoch 1/6  loss 1.002  train acc 0.571  val acc 0.689
+22:16:26  brain_mri / simple_cnn: started
+22:16:25  brain_mri / mlp: DONE  acc 0.701  F1 0.694
+22:16:24  brain_mri / mlp: epoch 6/6  loss 0.891  train acc 0.649  val acc 0.718
+22:16:16  brain_mri / mlp: epoch 5/6  loss 0.935  train acc 0.632  val acc 0.701
+22:16:11  brain_mri / mlp: epoch 4/6  loss 0.980  train acc 0.606  val acc 0.698
+22:16:04  brain_mri / mlp: epoch 3/6  loss 1.020  train acc 0.586  val acc 0.671
+22:15:58  brain_mri / mlp: epoch 2/6  loss 1.123  train acc 0.515  val acc 0.682
+22:15:50  brain_mri / mlp: epoch 1/6  loss 1.964  train acc 0.390  val acc 0.577
+22:15:34  brain_mri / mlp: started
+22:15:34  brain_mri / pca_logreg: DONE  acc 0.753  F1 0.752
+22:15:34  brain_mri / pca_svm_rbf: DONE  acc 0.891  F1 0.890
+22:15:22  brain_mri / classical (PCA / SVM / LogReg / k-means / GMM): started
+22:12:37  chest_tb / resnet18: DONE  acc 0.994  F1 0.993
+22:12:31  chest_tb / resnet18: epoch 6/6  loss 0.021  train acc 0.994  val acc 0.997
+22:10:10  chest_tb / resnet18: epoch 5/6  loss 0.032  train acc 0.990  val acc 0.979
+22:08:02  chest_tb / resnet18: epoch 4/6  loss 0.025  train acc 0.991  val acc 0.985
+22:06:14  chest_tb / resnet18: epoch 3/6  loss 0.052  train acc 0.982  val acc 0.903</pre>

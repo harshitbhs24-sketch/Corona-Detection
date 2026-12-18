@@ -1,0 +1,106 @@
+{
+ "chest_covid_radiography": [
+  {
+   "file": "chest_covid_radiography__COVID__0.jpg",
+   "true_class": "COVID"
+  },
+  {
+   "file": "chest_covid_radiography__COVID__1.jpg",
+   "true_class": "COVID"
+  },
+  {
+   "file": "chest_covid_radiography__Lung_Opacity__0.jpg",
+   "true_class": "Lung_Opacity"
+  },
+  {
+   "file": "chest_covid_radiography__Lung_Opacity__1.jpg",
+   "true_class": "Lung_Opacity"
+  },
+  {
+   "file": "chest_covid_radiography__Normal__0.jpg",
+   "true_class": "Normal"
+  },
+  {
+   "file": "chest_covid_radiography__Normal__1.jpg",
+   "true_class": "Normal"
+  },
+  {
+   "file": "chest_covid_radiography__Viral_Pneumonia__0.jpg",
+   "true_class": "Viral Pneumonia"
+  },
+  {
+   "file": "chest_covid_radiography__Viral_Pneumonia__1.jpg",
+   "true_class": "Viral Pneumonia"
+  }
+ ],
+ "chest_tb": [
+  {
+   "file": "chest_tb__Normal__0.jpg",
+   "true_class": "Normal"
+  },
+  {
+   "file": "chest_tb__Normal__1.jpg",
+   "true_class": "Normal"
+  },
+  {
+   "file": "chest_tb__Tuberculosis__0.jpg",
+   "true_class": "Tuberculosis"
+  },
+  {
+   "file": "chest_tb__Tuberculosis__1.jpg",
+   "true_class": "Tuberculosis"
+  }
+ ],
+ "brain_mri": [
+  {
+   "file": "brain_mri__glioma__0.jpg",
+   "true_class": "glioma"
+  },
+  {
+   "file": "brain_mri__glioma__1.jpg",
+   "true_class": "glioma"
+  },
+  {
+   "file": "brain_mri__meningioma__0.jpg",
+   "true_class": "meningioma"
+  },
+  {
+   "file": "brain_mri__meningioma__1.jpg",
+   "true_class": "meningioma"
+  },
+  {
+   "file": "brain_mri__notumor__0.jpg",
+   "true_class": "notumor"
+  },
+  {
+   "file": "brain_mri__notumor__1.jpg",
+   "true_class": "notumor"
+  },
+  {
+   "file": "brain_mri__pituitary__0.jpg",
+   "true_class": "pituitary"
+  },
+  {
+   "file": "brain_mri__pituitary__1.jpg",
+   "true_class": "pituitary"
+  }
+ ],
+ "malaria_cells": [
+  {
+   "file": "malaria_cells__Parasitized__0.jpg",
+   "true_class": "Parasitized"
+  },
+  {
+   "file": "malaria_cells__Parasitized__1.jpg",
+   "true_class": "Parasitized"
+  },
+  {
+   "file": "malaria_cells__Uninfected__0.jpg",
+   "true_class": "Uninfected"
+  },
+  {
+   "file": "malaria_cells__Uninfected__1.jpg",
+   "true_class": "Uninfected"
+  }
+ ]
+}

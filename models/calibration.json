@@ -1,0 +1,14 @@
+{
+ "chest_covid_radiography__mlp": 0.8004717826843262,
+ "chest_covid_radiography__simple_cnn": 0.8283255696296692,
+ "chest_covid_radiography__resnet18": 1.056843876838684,
+ "chest_tb__mlp": 0.32688385248184204,
+ "chest_tb__simple_cnn": 0.5525856018066406,
+ "chest_tb__resnet18": 0.5571064352989197,
+ "brain_mri__mlp": 0.6672364473342896,
+ "brain_mri__simple_cnn": 0.885730504989624,
+ "brain_mri__resnet18": 1.3153061866760254,
+ "malaria_cells__mlp": 0.5364133715629578,
+ "malaria_cells__simple_cnn": 0.8232014775276184,
+ "malaria_cells__resnet18": 1.3554155826568604
+}

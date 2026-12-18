@@ -1,0 +1,10 @@
+                 precision    recall  f1-score   support
+
+          COVID      0.928     0.858     0.891       225
+   Lung_Opacity      0.895     0.907     0.901       225
+         Normal      0.819     0.902     0.858       225
+Viral Pneumonia      0.990     0.946     0.967       202
+
+       accuracy                          0.902       877
+      macro avg      0.908     0.903     0.904       877
+   weighted avg      0.906     0.902     0.903       877

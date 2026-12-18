@@ -1,0 +1,610 @@
+{
+ "chest_covid_radiography__mlp": {
+  "dataset": "chest_covid_radiography",
+  "net": "mlp",
+  "temperature": 0.8004717826843262,
+  "ece_before": 0.08245582387547944,
+  "ece_after": 0.0425822148980953,
+  "nll_before": 0.6810513138771057,
+  "nll_after": 0.6617149114608765,
+  "accuracy": 0.7183580387685291,
+  "mean_conf_before": 0.6359022855758667,
+  "mean_conf_after": 0.6757758259773254
+ },
+ "chest_covid_radiography__simple_cnn": {
+  "dataset": "chest_covid_radiography",
+  "net": "simple_cnn",
+  "temperature": 0.8283255696296692,
+  "ece_before": 0.062410601222528714,
+  "ece_after": 0.02825054978291283,
+  "nll_before": 0.6123860478401184,
+  "nll_after": 0.6058526635169983,
+  "accuracy": 0.7514253135689852,
+  "mean_conf_before": 0.7158788442611694,
+  "mean_conf_after": 0.7559043169021606
+ },
+ "chest_covid_radiography__resnet18": {
+  "dataset": "chest_covid_radiography",
+  "net": "resnet18",
+  "temperature": 1.056843876838684,
+  "ece_before": 0.024490463692894565,
+  "ece_after": 0.02208012152153114,
+  "nll_before": 0.24228233098983765,
+  "nll_after": 0.2396656721830368,
+  "accuracy": 0.9087799315849487,
+  "mean_conf_before": 0.930525541305542,
+  "mean_conf_after": 0.9256379008293152,
+  "reliability_before": [
+   {
+    "lo": 0.4,
+    "hi": 0.467,
+    "n": 4,
+    "confidence": 0.4490925073623657,
+    "accuracy": 0.75
+   },
+   {
+    "lo": 0.467,
+    "hi": 0.533,
+    "n": 20,
+    "confidence": 0.5093294382095337,
+    "accuracy": 0.35
+   },
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 14,
+    "confidence": 0.5624291896820068,
+    "accuracy": 0.5
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 21,
+    "confidence": 0.639747679233551,
+    "accuracy": 0.5238095238095238
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 27,
+    "confidence": 0.6950433254241943,
+    "accuracy": 0.6296296296296297
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 29,
+    "confidence": 0.7695841193199158,
+    "accuracy": 0.7241379310344828
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 46,
+    "confidence": 0.8352101445198059,
+    "accuracy": 0.7608695652173914
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 67,
+    "confidence": 0.9049755334854126,
+    "accuracy": 0.8955223880597015
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 649,
+    "confidence": 0.9902034997940063,
+    "accuracy": 0.9799691833590138
+   }
+  ],
+  "reliability_after": [
+   {
+    "lo": 0.4,
+    "hi": 0.467,
+    "n": 4,
+    "confidence": 0.44080162048339844,
+    "accuracy": 0.75
+   },
+   {
+    "lo": 0.467,
+    "hi": 0.533,
+    "n": 20,
+    "confidence": 0.5053788423538208,
+    "accuracy": 0.35
+   },
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 17,
+    "confidence": 0.5627009868621826,
+    "accuracy": 0.5882352941176471
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 22,
+    "confidence": 0.6375577449798584,
+    "accuracy": 0.5454545454545454
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 28,
+    "confidence": 0.693587601184845,
+    "accuracy": 0.5357142857142857
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 36,
+    "confidence": 0.7718974947929382,
+    "accuracy": 0.7777777777777778
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 43,
+    "confidence": 0.8359794020652771,
+    "accuracy": 0.7906976744186046
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 78,
+    "confidence": 0.9050340056419373,
+    "accuracy": 0.9102564102564102
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 629,
+    "confidence": 0.9897820949554443,
+    "accuracy": 0.9809220985691574
+   }
+  ]
+ },
+ "chest_tb__mlp": {
+  "dataset": "chest_tb",
+  "net": "mlp",
+  "temperature": 0.32688385248184204,
+  "ece_before": 0.08617256699186378,
+  "ece_after": 0.03212619586424398,
+  "nll_before": 0.19403214752674103,
+  "nll_after": 0.1594371646642685,
+  "accuracy": 0.9424242424242424,
+  "mean_conf_before": 0.8661388158798218,
+  "mean_conf_after": 0.9544837474822998
+ },
+ "chest_tb__simple_cnn": {
+  "dataset": "chest_tb",
+  "net": "simple_cnn",
+  "temperature": 0.5525856018066406,
+  "ece_before": 0.020826352726329458,
+  "ece_after": 0.027853651660861425,
+  "nll_before": 0.12500035762786865,
+  "nll_after": 0.13335925340652466,
+  "accuracy": 0.9515151515151515,
+  "mean_conf_before": 0.9395301342010498,
+  "mean_conf_after": 0.9704933762550354
+ },
+ "chest_tb__resnet18": {
+  "dataset": "chest_tb",
+  "net": "resnet18",
+  "temperature": 0.5571064352989197,
+  "ece_before": 0.011449342243599168,
+  "ece_after": 0.00533076651168592,
+  "nll_before": 0.018461398780345917,
+  "nll_after": 0.01277064997702837,
+  "accuracy": 0.9939393939393939,
+  "mean_conf_before": 0.9865251779556274,
+  "mean_conf_after": 0.9935052990913391,
+  "reliability_before": [
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 3,
+    "confidence": 0.5567930340766907,
+    "accuracy": 0.6666666666666666
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 1,
+    "confidence": 0.6657871603965759,
+    "accuracy": 0.0
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 1,
+    "confidence": 0.6790627241134644,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 2,
+    "confidence": 0.7933842539787292,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 3,
+    "confidence": 0.8292830586433411,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 8,
+    "confidence": 0.9051515460014343,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 312,
+    "confidence": 0.9975071549415588,
+    "accuracy": 1.0
+   }
+  ],
+  "reliability_after": [
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 1,
+    "confidence": 0.5626705884933472,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 2,
+    "confidence": 0.6197723150253296,
+    "accuracy": 0.5
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 2,
+    "confidence": 0.7842077016830444,
+    "accuracy": 0.5
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 3,
+    "confidence": 0.919839084148407,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 322,
+    "confidence": 0.9991509914398193,
+    "accuracy": 1.0
+   }
+  ]
+ },
+ "brain_mri__mlp": {
+  "dataset": "brain_mri",
+  "net": "mlp",
+  "temperature": 0.6672364473342896,
+  "ece_before": 0.09467511233356264,
+  "ece_after": 0.053180083566241806,
+  "nll_before": 0.7837144732475281,
+  "nll_after": 0.7561509013175964,
+  "accuracy": 0.7011111111111111,
+  "mean_conf_before": 0.6121647357940674,
+  "mean_conf_after": 0.7117876410484314
+ },
+ "brain_mri__simple_cnn": {
+  "dataset": "brain_mri",
+  "net": "simple_cnn",
+  "temperature": 0.885730504989624,
+  "ece_before": 0.04862817628516091,
+  "ece_after": 0.04545218070348104,
+  "nll_before": 0.5194793939590454,
+  "nll_after": 0.5166351199150085,
+  "accuracy": 0.7966666666666666,
+  "mean_conf_before": 0.7708321213722229,
+  "mean_conf_after": 0.7944592237472534
+ },
+ "brain_mri__resnet18": {
+  "dataset": "brain_mri",
+  "net": "resnet18",
+  "temperature": 1.3153061866760254,
+  "ece_before": 0.006400801440080017,
+  "ece_after": 0.014728270769119254,
+  "nll_before": 0.06184529513120651,
+  "nll_after": 0.06425672024488449,
+  "accuracy": 0.9822222222222222,
+  "mean_conf_before": 0.9814347624778748,
+  "mean_conf_after": 0.9710220694541931,
+  "reliability_before": [
+   {
+    "lo": 0.333,
+    "hi": 0.4,
+    "n": 1,
+    "confidence": 0.3986804783344269,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.467,
+    "hi": 0.533,
+    "n": 3,
+    "confidence": 0.5150770545005798,
+    "accuracy": 0.6666666666666666
+   },
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 6,
+    "confidence": 0.5721721053123474,
+    "accuracy": 0.6666666666666666
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 8,
+    "confidence": 0.6354539394378662,
+    "accuracy": 0.625
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 7,
+    "confidence": 0.7030786871910095,
+    "accuracy": 0.7142857142857143
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 6,
+    "confidence": 0.7565509676933289,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 10,
+    "confidence": 0.8400545120239258,
+    "accuracy": 0.8
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 12,
+    "confidence": 0.9106189608573914,
+    "accuracy": 0.9166666666666666
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 847,
+    "confidence": 0.9965074062347412,
+    "accuracy": 0.9940968122786304
+   }
+  ],
+  "reliability_after": [
+   {
+    "lo": 0.333,
+    "hi": 0.4,
+    "n": 1,
+    "confidence": 0.38168835639953613,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.467,
+    "hi": 0.533,
+    "n": 5,
+    "confidence": 0.502331018447876,
+    "accuracy": 0.6
+   },
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 9,
+    "confidence": 0.565692663192749,
+    "accuracy": 0.7777777777777778
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 10,
+    "confidence": 0.6325505971908569,
+    "accuracy": 0.6
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 8,
+    "confidence": 0.6971547603607178,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 9,
+    "confidence": 0.7732519507408142,
+    "accuracy": 0.6666666666666666
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 11,
+    "confidence": 0.8446287512779236,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 30,
+    "confidence": 0.9100958108901978,
+    "accuracy": 0.9
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 817,
+    "confidence": 0.9920189380645752,
+    "accuracy": 0.9975520195838433
+   }
+  ]
+ },
+ "malaria_cells__mlp": {
+  "dataset": "malaria_cells",
+  "net": "mlp",
+  "temperature": 0.5364133715629578,
+  "ece_before": 0.08805414173338152,
+  "ece_after": 0.06537016497717962,
+  "nll_before": 0.6456019282341003,
+  "nll_after": 0.6372585296630859,
+  "accuracy": 0.6577777777777778,
+  "mean_conf_before": 0.5797501802444458,
+  "mean_conf_after": 0.6385298371315002
+ },
+ "malaria_cells__simple_cnn": {
+  "dataset": "malaria_cells",
+  "net": "simple_cnn",
+  "temperature": 0.8232014775276184,
+  "ece_before": 0.07318683730231394,
+  "ece_after": 0.06106304062737357,
+  "nll_before": 0.3322003185749054,
+  "nll_after": 0.3308948874473572,
+  "accuracy": 0.8533333333333334,
+  "mean_conf_before": 0.8538738489151001,
+  "mean_conf_after": 0.8854041695594788
+ },
+ "malaria_cells__resnet18": {
+  "dataset": "malaria_cells",
+  "net": "resnet18",
+  "temperature": 1.3554155826568604,
+  "ece_before": 0.030422988202836742,
+  "ece_after": 0.0172303503089481,
+  "nll_before": 0.16933377087116241,
+  "nll_after": 0.15149329602718353,
+  "accuracy": 0.9577777777777777,
+  "mean_conf_before": 0.9744197726249695,
+  "mean_conf_after": 0.9573502540588379,
+  "reliability_before": [
+   {
+    "lo": 0.467,
+    "hi": 0.533,
+    "n": 1,
+    "confidence": 0.5307691097259521,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 1,
+    "confidence": 0.5594483613967896,
+    "accuracy": 0.0
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 3,
+    "confidence": 0.6317117810249329,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 7,
+    "confidence": 0.7007202506065369,
+    "accuracy": 0.5714285714285714
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 4,
+    "confidence": 0.7715134620666504,
+    "accuracy": 0.75
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 9,
+    "confidence": 0.8303741812705994,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 24,
+    "confidence": 0.9100244641304016,
+    "accuracy": 0.875
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 401,
+    "confidence": 0.9930136799812317,
+    "accuracy": 0.972568578553616
+   }
+  ],
+  "reliability_after": [
+   {
+    "lo": 0.467,
+    "hi": 0.533,
+    "n": 1,
+    "confidence": 0.5227139592170715,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.533,
+    "hi": 0.6,
+    "n": 3,
+    "confidence": 0.5794277191162109,
+    "accuracy": 0.6666666666666666
+   },
+   {
+    "lo": 0.6,
+    "hi": 0.667,
+    "n": 7,
+    "confidence": 0.641718327999115,
+    "accuracy": 0.5714285714285714
+   },
+   {
+    "lo": 0.667,
+    "hi": 0.733,
+    "n": 5,
+    "confidence": 0.7031612396240234,
+    "accuracy": 0.8
+   },
+   {
+    "lo": 0.733,
+    "hi": 0.8,
+    "n": 9,
+    "confidence": 0.7640097737312317,
+    "accuracy": 1.0
+   },
+   {
+    "lo": 0.8,
+    "hi": 0.867,
+    "n": 16,
+    "confidence": 0.8358814120292664,
+    "accuracy": 0.875
+   },
+   {
+    "lo": 0.867,
+    "hi": 0.933,
+    "n": 41,
+    "confidence": 0.8984988927841187,
+    "accuracy": 0.8292682926829268
+   },
+   {
+    "lo": 0.933,
+    "hi": 1.0,
+    "n": 368,
+    "confidence": 0.9876363277435303,
+    "accuracy": 0.9864130434782609
+   }
+  ]
+ }
+}

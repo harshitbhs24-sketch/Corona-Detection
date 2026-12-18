@@ -1,0 +1,47 @@
+{
+ "dataset": "brain_mri",
+ "task": "Brain MRI: Tumor type",
+ "classes": [
+  "glioma",
+  "meningioma",
+  "notumor",
+  "pituitary"
+ ],
+ "split": {
+  "train": 4200,
+  "val": 900,
+  "test": 900
+ },
+ "size": 96,
+ "epochs": 10,
+ "device": "cpu",
+ "max_per_class": 1500,
+ "results": {
+  "simple_cnn": {
+   "accuracy": 0.7366666666666667,
+   "balanced_accuracy": 0.7366666666666667,
+   "precision_macro": 0.7713752254555378,
+   "recall_macro": 0.7366666666666667,
+   "f1_macro": 0.7412425459146601,
+   "roc_auc_ovr": 0.9354765432098766,
+   "best_val_accuracy": 0.7733333333333333,
+   "train_seconds": 585.0,
+   "params": 356036,
+   "pretrained_weights": false
+  },
+  "resnet18": {
+   "accuracy": 0.9733333333333334,
+   "balanced_accuracy": 0.9733333333333334,
+   "precision_macro": 0.9737840069740391,
+   "recall_macro": 0.9733333333333334,
+   "f1_macro": 0.9733898339405147,
+   "roc_auc_ovr": 0.9987539094650206,
+   "best_val_accuracy": 0.97,
+   "train_seconds": 1462.2,
+   "params": 11178564,
+   "pretrained_weights": true
+  }
+ },
+ "unsupervised": {},
+ "pca": {}
+}
