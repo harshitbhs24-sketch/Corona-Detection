@@ -9,9 +9,6 @@ node_modules/
 datasets/
 results/_cache/
 hf_space/torch_hub/
-hf_space/models/
-*.pth
-*.pt
 *.joblib
 *.npz
 *.npy
@@ -29,3 +26,6 @@ kaggle.json
 # local logs
 hf_*_log.txt
 hf_*_err.txt
+# keep trained model weights
+!models/**
+!hf_space/models/**
